@@ -1,0 +1,5 @@
+﻿objetivo,algoritmo,f1_macro_cv,desviacion_cv,mejores_parametros
+categoria,Regresion_Logistica,0.639046410178864,0.1761392333267046,"{""clasificador__C"": 10, ""clasificador__class_weight"": ""balanced"", ""tfidf__min_df"": 1, ""tfidf__ngram_range"": [1, 1]}"
+categoria,Naive_Bayes,0.563078658384386,0.12030182662905282,"{""clasificador__alpha"": 0.1, ""tfidf__min_df"": 1, ""tfidf__ngram_range"": [1, 1]}"
+prioridad,Regresion_Logistica,0.7224324841288134,0.07754014895739084,"{""clasificador__C"": 1, ""clasificador__class_weight"": ""balanced"", ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 1]}"
+prioridad,Naive_Bayes,0.6499850201731923,0.12184416653039044,"{""clasificador__alpha"": 0.5, ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 1]}"

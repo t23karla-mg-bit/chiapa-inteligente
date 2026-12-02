@@ -1,0 +1,301 @@
+﻿id_queja,grupo_plantilla,conjunto
+SIM-0001,Drenaje_Alta_1,entrenamiento
+SIM-0002,Espacios públicos_Media_1,prueba
+SIM-0003,Infraestructura vial_Alta_0,entrenamiento
+SIM-0004,Agua potable_Alta_4,prueba
+SIM-0005,Drenaje_Media_3,entrenamiento
+SIM-0006,Drenaje_Media_1,entrenamiento
+SIM-0007,Infraestructura vial_Baja_3,entrenamiento
+SIM-0008,Residuos sólidos_Alta_2,entrenamiento
+SIM-0009,Agua potable_Alta_1,entrenamiento
+SIM-0010,Infraestructura vial_Media_1,prueba
+SIM-0011,Drenaje_Media_0,entrenamiento
+SIM-0012,Alumbrado público_Alta_0,entrenamiento
+SIM-0013,Drenaje_Alta_3,entrenamiento
+SIM-0014,Agua potable_Baja_4,prueba
+SIM-0015,Infraestructura vial_Media_4,entrenamiento
+SIM-0016,Drenaje_Alta_4,prueba
+SIM-0017,Espacios públicos_Baja_3,entrenamiento
+SIM-0018,Drenaje_Alta_2,entrenamiento
+SIM-0019,Residuos sólidos_Baja_4,entrenamiento
+SIM-0020,Infraestructura vial_Alta_4,prueba
+SIM-0021,Alumbrado público_Media_0,entrenamiento
+SIM-0022,Residuos sólidos_Alta_3,entrenamiento
+SIM-0023,Drenaje_Baja_1,prueba
+SIM-0024,Espacios públicos_Alta_4,entrenamiento
+SIM-0025,Residuos sólidos_Alta_1,prueba
+SIM-0026,Agua potable_Baja_1,entrenamiento
+SIM-0027,Espacios públicos_Baja_0,entrenamiento
+SIM-0028,Espacios públicos_Baja_4,prueba
+SIM-0029,Infraestructura vial_Alta_4,prueba
+SIM-0030,Drenaje_Media_3,entrenamiento
+SIM-0031,Agua potable_Alta_4,prueba
+SIM-0032,Infraestructura vial_Alta_0,entrenamiento
+SIM-0033,Agua potable_Media_2,entrenamiento
+SIM-0034,Agua potable_Media_4,prueba
+SIM-0035,Drenaje_Alta_4,prueba
+SIM-0036,Residuos sólidos_Media_4,prueba
+SIM-0037,Agua potable_Alta_2,entrenamiento
+SIM-0038,Alumbrado público_Baja_4,entrenamiento
+SIM-0039,Agua potable_Baja_1,entrenamiento
+SIM-0040,Alumbrado público_Media_4,prueba
+SIM-0041,Alumbrado público_Baja_3,entrenamiento
+SIM-0042,Alumbrado público_Media_3,entrenamiento
+SIM-0043,Espacios públicos_Baja_1,entrenamiento
+SIM-0044,Alumbrado público_Alta_4,entrenamiento
+SIM-0045,Alumbrado público_Media_2,entrenamiento
+SIM-0046,Alumbrado público_Alta_1,entrenamiento
+SIM-0047,Drenaje_Media_2,entrenamiento
+SIM-0048,Drenaje_Media_4,prueba
+SIM-0049,Residuos sólidos_Alta_4,entrenamiento
+SIM-0050,Drenaje_Media_4,prueba
+SIM-0051,Infraestructura vial_Media_0,entrenamiento
+SIM-0052,Residuos sólidos_Baja_2,prueba
+SIM-0053,Drenaje_Media_0,entrenamiento
+SIM-0054,Alumbrado público_Media_4,prueba
+SIM-0055,Espacios públicos_Baja_4,prueba
+SIM-0056,Espacios públicos_Baja_4,prueba
+SIM-0057,Alumbrado público_Baja_3,entrenamiento
+SIM-0058,Alumbrado público_Baja_4,entrenamiento
+SIM-0059,Infraestructura vial_Baja_4,entrenamiento
+SIM-0060,Agua potable_Media_0,entrenamiento
+SIM-0061,Drenaje_Media_1,entrenamiento
+SIM-0062,Alumbrado público_Alta_0,entrenamiento
+SIM-0063,Agua potable_Alta_1,entrenamiento
+SIM-0064,Infraestructura vial_Media_2,entrenamiento
+SIM-0065,Infraestructura vial_Media_3,entrenamiento
+SIM-0066,Agua potable_Media_4,prueba
+SIM-0067,Agua potable_Media_2,entrenamiento
+SIM-0068,Espacios públicos_Media_1,prueba
+SIM-0069,Alumbrado público_Alta_0,entrenamiento
+SIM-0070,Infraestructura vial_Media_0,entrenamiento
+SIM-0071,Residuos sólidos_Alta_4,entrenamiento
+SIM-0072,Residuos sólidos_Media_4,prueba
+SIM-0073,Drenaje_Media_0,entrenamiento
+SIM-0074,Infraestructura vial_Baja_3,entrenamiento
+SIM-0075,Residuos sólidos_Media_2,entrenamiento
+SIM-0076,Espacios públicos_Baja_0,entrenamiento
+SIM-0077,Alumbrado público_Media_2,entrenamiento
+SIM-0078,Alumbrado público_Media_3,entrenamiento
+SIM-0079,Alumbrado público_Media_1,entrenamiento
+SIM-0080,Espacios públicos_Baja_0,entrenamiento
+SIM-0081,Infraestructura vial_Alta_2,entrenamiento
+SIM-0082,Infraestructura vial_Alta_0,entrenamiento
+SIM-0083,Agua potable_Alta_4,prueba
+SIM-0084,Residuos sólidos_Media_2,entrenamiento
+SIM-0085,Alumbrado público_Media_0,entrenamiento
+SIM-0086,Residuos sólidos_Alta_0,entrenamiento
+SIM-0087,Residuos sólidos_Media_2,entrenamiento
+SIM-0088,Alumbrado público_Media_4,prueba
+SIM-0089,Agua potable_Alta_2,entrenamiento
+SIM-0090,Agua potable_Alta_2,entrenamiento
+SIM-0091,Infraestructura vial_Baja_0,prueba
+SIM-0092,Residuos sólidos_Alta_0,entrenamiento
+SIM-0093,Alumbrado público_Media_2,entrenamiento
+SIM-0094,Drenaje_Alta_4,prueba
+SIM-0095,Agua potable_Media_0,entrenamiento
+SIM-0096,Agua potable_Alta_0,entrenamiento
+SIM-0097,Infraestructura vial_Media_2,entrenamiento
+SIM-0098,Residuos sólidos_Baja_4,entrenamiento
+SIM-0099,Espacios públicos_Baja_2,entrenamiento
+SIM-0100,Alumbrado público_Media_0,entrenamiento
+SIM-0101,Drenaje_Media_0,entrenamiento
+SIM-0102,Alumbrado público_Media_1,entrenamiento
+SIM-0103,Agua potable_Media_4,prueba
+SIM-0104,Infraestructura vial_Media_3,entrenamiento
+SIM-0105,Espacios públicos_Media_2,entrenamiento
+SIM-0106,Drenaje_Media_0,entrenamiento
+SIM-0107,Residuos sólidos_Baja_3,entrenamiento
+SIM-0108,Agua potable_Alta_0,entrenamiento
+SIM-0109,Infraestructura vial_Media_4,entrenamiento
+SIM-0110,Alumbrado público_Baja_0,entrenamiento
+SIM-0111,Residuos sólidos_Media_3,entrenamiento
+SIM-0112,Espacios públicos_Media_1,prueba
+SIM-0113,Alumbrado público_Baja_1,entrenamiento
+SIM-0114,Drenaje_Baja_3,entrenamiento
+SIM-0115,Drenaje_Baja_2,entrenamiento
+SIM-0116,Residuos sólidos_Media_2,entrenamiento
+SIM-0117,Residuos sólidos_Baja_0,entrenamiento
+SIM-0118,Espacios públicos_Baja_2,entrenamiento
+SIM-0119,Infraestructura vial_Baja_2,entrenamiento
+SIM-0120,Drenaje_Alta_0,entrenamiento
+SIM-0121,Alumbrado público_Alta_2,entrenamiento
+SIM-0122,Infraestructura vial_Media_2,entrenamiento
+SIM-0123,Infraestructura vial_Media_0,entrenamiento
+SIM-0124,Infraestructura vial_Alta_3,entrenamiento
+SIM-0125,Residuos sólidos_Baja_1,entrenamiento
+SIM-0126,Espacios públicos_Alta_1,entrenamiento
+SIM-0127,Agua potable_Media_4,prueba
+SIM-0128,Residuos sólidos_Media_3,entrenamiento
+SIM-0129,Infraestructura vial_Baja_1,entrenamiento
+SIM-0130,Espacios públicos_Baja_1,entrenamiento
+SIM-0131,Residuos sólidos_Baja_1,entrenamiento
+SIM-0132,Residuos sólidos_Alta_2,entrenamiento
+SIM-0133,Infraestructura vial_Alta_1,entrenamiento
+SIM-0134,Residuos sólidos_Media_1,entrenamiento
+SIM-0135,Espacios públicos_Baja_3,entrenamiento
+SIM-0136,Espacios públicos_Baja_1,entrenamiento
+SIM-0137,Infraestructura vial_Alta_2,entrenamiento
+SIM-0138,Infraestructura vial_Media_0,entrenamiento
+SIM-0139,Infraestructura vial_Media_1,prueba
+SIM-0140,Agua potable_Alta_1,entrenamiento
+SIM-0141,Residuos sólidos_Media_0,entrenamiento
+SIM-0142,Residuos sólidos_Baja_2,prueba
+SIM-0143,Infraestructura vial_Media_4,entrenamiento
+SIM-0144,Residuos sólidos_Media_1,entrenamiento
+SIM-0145,Drenaje_Alta_1,entrenamiento
+SIM-0146,Espacios públicos_Media_2,entrenamiento
+SIM-0147,Residuos sólidos_Media_1,entrenamiento
+SIM-0148,Alumbrado público_Media_3,entrenamiento
+SIM-0149,Agua potable_Media_3,entrenamiento
+SIM-0150,Alumbrado público_Media_2,entrenamiento
+SIM-0151,Espacios públicos_Media_1,prueba
+SIM-0152,Residuos sólidos_Alta_2,entrenamiento
+SIM-0153,Drenaje_Alta_2,entrenamiento
+SIM-0154,Infraestructura vial_Alta_1,entrenamiento
+SIM-0155,Espacios públicos_Baja_3,entrenamiento
+SIM-0156,Drenaje_Baja_1,prueba
+SIM-0157,Drenaje_Alta_0,entrenamiento
+SIM-0158,Alumbrado público_Media_1,entrenamiento
+SIM-0159,Infraestructura vial_Baja_1,entrenamiento
+SIM-0160,Alumbrado público_Baja_4,entrenamiento
+SIM-0161,Drenaje_Alta_3,entrenamiento
+SIM-0162,Infraestructura vial_Alta_2,entrenamiento
+SIM-0163,Agua potable_Alta_0,entrenamiento
+SIM-0164,Agua potable_Media_3,entrenamiento
+SIM-0165,Agua potable_Media_3,entrenamiento
+SIM-0166,Residuos sólidos_Baja_2,prueba
+SIM-0167,Espacios públicos_Baja_2,entrenamiento
+SIM-0168,Espacios públicos_Alta_4,entrenamiento
+SIM-0169,Infraestructura vial_Media_1,prueba
+SIM-0170,Alumbrado público_Alta_2,entrenamiento
+SIM-0171,Alumbrado público_Baja_2,prueba
+SIM-0172,Drenaje_Alta_0,entrenamiento
+SIM-0173,Drenaje_Baja_0,entrenamiento
+SIM-0174,Agua potable_Baja_0,entrenamiento
+SIM-0175,Alumbrado público_Baja_3,entrenamiento
+SIM-0176,Drenaje_Baja_2,entrenamiento
+SIM-0177,Residuos sólidos_Baja_1,entrenamiento
+SIM-0178,Agua potable_Media_1,entrenamiento
+SIM-0179,Espacios públicos_Baja_0,entrenamiento
+SIM-0180,Residuos sólidos_Baja_4,entrenamiento
+SIM-0181,Drenaje_Alta_3,entrenamiento
+SIM-0182,Agua potable_Alta_3,entrenamiento
+SIM-0183,Espacios públicos_Media_1,prueba
+SIM-0184,Espacios públicos_Baja_4,prueba
+SIM-0185,Residuos sólidos_Alta_3,entrenamiento
+SIM-0186,Espacios públicos_Media_2,entrenamiento
+SIM-0187,Espacios públicos_Media_3,entrenamiento
+SIM-0188,Infraestructura vial_Media_3,entrenamiento
+SIM-0189,Alumbrado público_Baja_4,entrenamiento
+SIM-0190,Agua potable_Media_1,entrenamiento
+SIM-0191,Alumbrado público_Alta_2,entrenamiento
+SIM-0192,Infraestructura vial_Alta_0,entrenamiento
+SIM-0193,Drenaje_Media_4,prueba
+SIM-0194,Drenaje_Alta_2,entrenamiento
+SIM-0195,Drenaje_Baja_0,entrenamiento
+SIM-0196,Agua potable_Alta_3,entrenamiento
+SIM-0197,Espacios públicos_Baja_1,entrenamiento
+SIM-0198,Espacios públicos_Media_3,entrenamiento
+SIM-0199,Agua potable_Media_4,prueba
+SIM-0200,Drenaje_Alta_3,entrenamiento
+SIM-0201,Agua potable_Alta_3,entrenamiento
+SIM-0202,Residuos sólidos_Media_0,entrenamiento
+SIM-0203,Agua potable_Media_3,entrenamiento
+SIM-0204,Drenaje_Alta_4,prueba
+SIM-0205,Infraestructura vial_Alta_2,entrenamiento
+SIM-0206,Drenaje_Alta_2,entrenamiento
+SIM-0207,Espacios públicos_Baja_3,entrenamiento
+SIM-0208,Residuos sólidos_Baja_3,entrenamiento
+SIM-0209,Alumbrado público_Alta_0,entrenamiento
+SIM-0210,Residuos sólidos_Baja_0,entrenamiento
+SIM-0211,Residuos sólidos_Media_4,prueba
+SIM-0212,Espacios públicos_Baja_2,entrenamiento
+SIM-0213,Agua potable_Alta_3,entrenamiento
+SIM-0214,Alumbrado público_Media_0,entrenamiento
+SIM-0215,Espacios públicos_Media_4,entrenamiento
+SIM-0216,Alumbrado público_Alta_3,prueba
+SIM-0217,Agua potable_Baja_2,entrenamiento
+SIM-0218,Espacios públicos_Baja_4,prueba
+SIM-0219,Infraestructura vial_Alta_1,entrenamiento
+SIM-0220,Agua potable_Baja_4,prueba
+SIM-0221,Residuos sólidos_Media_1,entrenamiento
+SIM-0222,Espacios públicos_Baja_2,entrenamiento
+SIM-0223,Drenaje_Alta_1,entrenamiento
+SIM-0224,Infraestructura vial_Alta_4,prueba
+SIM-0225,Agua potable_Media_1,entrenamiento
+SIM-0226,Espacios públicos_Media_3,entrenamiento
+SIM-0227,Residuos sólidos_Alta_4,entrenamiento
+SIM-0228,Alumbrado público_Media_0,entrenamiento
+SIM-0229,Drenaje_Alta_1,entrenamiento
+SIM-0230,Drenaje_Alta_0,entrenamiento
+SIM-0231,Agua potable_Media_2,entrenamiento
+SIM-0232,Drenaje_Baja_4,entrenamiento
+SIM-0233,Espacios públicos_Baja_3,entrenamiento
+SIM-0234,Espacios públicos_Media_3,entrenamiento
+SIM-0235,Infraestructura vial_Baja_2,entrenamiento
+SIM-0236,Agua potable_Alta_4,prueba
+SIM-0237,Agua potable_Baja_3,entrenamiento
+SIM-0238,Alumbrado público_Baja_0,entrenamiento
+SIM-0239,Espacios públicos_Media_4,entrenamiento
+SIM-0240,Drenaje_Media_2,entrenamiento
+SIM-0241,Espacios públicos_Baja_1,entrenamiento
+SIM-0242,Drenaje_Alta_2,entrenamiento
+SIM-0243,Infraestructura vial_Alta_4,prueba
+SIM-0244,Agua potable_Baja_4,prueba
+SIM-0245,Drenaje_Alta_4,prueba
+SIM-0246,Residuos sólidos_Baja_3,entrenamiento
+SIM-0247,Infraestructura vial_Baja_0,prueba
+SIM-0248,Drenaje_Alta_3,entrenamiento
+SIM-0249,Espacios públicos_Alta_2,entrenamiento
+SIM-0250,Agua potable_Alta_3,entrenamiento
+SIM-0251,Residuos sólidos_Alta_3,entrenamiento
+SIM-0252,Alumbrado público_Alta_1,entrenamiento
+SIM-0253,Residuos sólidos_Media_4,prueba
+SIM-0254,Agua potable_Alta_2,entrenamiento
+SIM-0255,Residuos sólidos_Media_0,entrenamiento
+SIM-0256,Residuos sólidos_Alta_2,entrenamiento
+SIM-0257,Agua potable_Baja_4,prueba
+SIM-0258,Alumbrado público_Media_1,entrenamiento
+SIM-0259,Drenaje_Alta_0,entrenamiento
+SIM-0260,Agua potable_Media_0,entrenamiento
+SIM-0261,Alumbrado público_Baja_1,entrenamiento
+SIM-0262,Alumbrado público_Alta_2,entrenamiento
+SIM-0263,Drenaje_Baja_0,entrenamiento
+SIM-0264,Agua potable_Alta_2,entrenamiento
+SIM-0265,Alumbrado público_Baja_2,prueba
+SIM-0266,Infraestructura vial_Alta_2,entrenamiento
+SIM-0267,Espacios públicos_Baja_4,prueba
+SIM-0268,Residuos sólidos_Media_3,entrenamiento
+SIM-0269,Espacios públicos_Baja_1,entrenamiento
+SIM-0270,Drenaje_Baja_2,entrenamiento
+SIM-0271,Alumbrado público_Alta_3,prueba
+SIM-0272,Alumbrado público_Alta_2,entrenamiento
+SIM-0273,Infraestructura vial_Media_3,entrenamiento
+SIM-0274,Infraestructura vial_Media_4,entrenamiento
+SIM-0275,Espacios públicos_Baja_1,entrenamiento
+SIM-0276,Infraestructura vial_Media_2,entrenamiento
+SIM-0277,Infraestructura vial_Alta_3,entrenamiento
+SIM-0278,Alumbrado público_Alta_3,prueba
+SIM-0279,Agua potable_Baja_2,entrenamiento
+SIM-0280,Drenaje_Media_2,entrenamiento
+SIM-0281,Espacios públicos_Alta_3,prueba
+SIM-0282,Agua potable_Media_2,entrenamiento
+SIM-0283,Infraestructura vial_Alta_1,entrenamiento
+SIM-0284,Espacios públicos_Baja_0,entrenamiento
+SIM-0285,Infraestructura vial_Baja_2,entrenamiento
+SIM-0286,Espacios públicos_Media_4,entrenamiento
+SIM-0287,Residuos sólidos_Baja_1,entrenamiento
+SIM-0288,Residuos sólidos_Media_3,entrenamiento
+SIM-0289,Infraestructura vial_Alta_3,entrenamiento
+SIM-0290,Alumbrado público_Baja_1,entrenamiento
+SIM-0291,Alumbrado público_Baja_1,entrenamiento
+SIM-0292,Drenaje_Alta_1,entrenamiento
+SIM-0293,Residuos sólidos_Media_2,entrenamiento
+SIM-0294,Espacios públicos_Baja_2,entrenamiento
+SIM-0295,Agua potable_Media_0,entrenamiento
+SIM-0296,Infraestructura vial_Media_3,entrenamiento
+SIM-0297,Alumbrado público_Media_3,entrenamiento
+SIM-0298,Residuos sólidos_Alta_3,entrenamiento
+SIM-0299,Espacios públicos_Baja_4,prueba
+SIM-0300,Residuos sólidos_Alta_0,entrenamiento

@@ -1,0 +1,96 @@
+{
+    "proyecto": "Chiapa Inteligente",
+    "version": "0.1.0-provisional",
+    "fecha_versionamiento": "2026-11-30T03:14:06.470300+00:00",
+    "municipio": "San José Chiapa",
+    "estado": "Puebla",
+    "origen_datos": "Dataset sintetico provisional",
+    "numero_registros": 300,
+    "entorno": "AWS EC2 Ubuntu",
+    "estado_version": "Respaldo academico provisional",
+    "aprobado_produccion_real": false,
+    "revision_humana_obligatoria": true,
+    "artefactos": [
+        {
+            "archivo": "modelo_categoria.pkl",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/modelo_categoria.pkl",
+            "tamano_bytes": 16924,
+            "sha256": "276f0838408ef31a55324e91c2228a78bc51d454f0b4fa2125de41af9a68afc8"
+        },
+        {
+            "archivo": "modelo_prioridad.pkl",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/modelo_prioridad.pkl",
+            "tamano_bytes": 10852,
+            "sha256": "f36b225f212abf0aff02d5ff8f8423d79ef9106afbc9830b8b903a89029279e1"
+        },
+        {
+            "archivo": "metricas_modelos.csv",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/metricas_modelos.csv",
+            "tamano_bytes": 439,
+            "sha256": "b9c718af9b5c308a2b3a2a0c9a312292257bccfc42b22ca5650d1a02604cd79e"
+        },
+        {
+            "archivo": "metadata_entrenamiento.json",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/metadata_entrenamiento.json",
+            "tamano_bytes": 5385,
+            "sha256": "b9f4e9d17618e25d169273c75244b5d253783b0b506f873425f8fb227f3c32ec"
+        },
+        {
+            "archivo": "reporte_calidad.json",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/reporte_calidad.json",
+            "tamano_bytes": 1044,
+            "sha256": "0e859d25de12196a4d7b60d008a6f8d4e9939ec5e613a6fc7d3a92a475c5e742"
+        },
+        {
+            "archivo": "matriz_confusion_categoria.png",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/matriz_confusion_categoria.png",
+            "tamano_bytes": 125517,
+            "sha256": "2cd4d0dc68509eb29dd6af284f57d91c267f9b81ca440768b50060aa1c32904e"
+        },
+        {
+            "archivo": "matriz_confusion_prioridad.png",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/matriz_confusion_prioridad.png",
+            "tamano_bytes": 63195,
+            "sha256": "1e1be1a821b1f59aca1088145d2313a54d3b81af60b7dbbe9d62fc2a7614dfa4"
+        },
+        {
+            "archivo": "comparacion_algoritmos.csv",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/comparacion_algoritmos.csv",
+            "tamano_bytes": 758,
+            "sha256": "ef4a9a5650b656f2bd66f54e334138da74bbbad58c6f4235497b9d047685b127"
+        },
+        {
+            "archivo": "division_dataset.csv",
+            "ruta_s3": "s3://chiapa-inteligente/versiones/0.1.0-provisional/division_dataset.csv",
+            "tamano_bytes": 13921,
+            "sha256": "5d608757288eac889f2bf5580cc160d632fe769ee56b2775d1f2a2b6fbd5ce3a"
+        }
+    ],
+    "metricas": [
+        {
+            "objetivo": "categoria",
+            "algoritmo": "Regresion_Logistica",
+            "accuracy": 0.7868852459,
+            "precision_macro": 0.813997114,
+            "recall_macro": 0.7978988604,
+            "f1_macro": 0.7774804905,
+            "f1_macro_cv": 0.6390464102,
+            "desviacion_cv": 0.1761392333,
+            "registros_entrenamiento": 239,
+            "registros_prueba": 61
+        },
+        {
+            "objetivo": "prioridad",
+            "algoritmo": "Regresion_Logistica",
+            "accuracy": 0.7704918033,
+            "precision_macro": 0.8194444444,
+            "recall_macro": 0.7627214171,
+            "f1_macro": 0.765974026,
+            "f1_macro_cv": 0.7224324841,
+            "desviacion_cv": 0.077540149,
+            "registros_entrenamiento": 239,
+            "registros_prueba": 61
+        }
+    ],
+    "observaciones": "Version respaldada para demostracion academica. Requiere entrenamiento y validacion con datos reales."
+}

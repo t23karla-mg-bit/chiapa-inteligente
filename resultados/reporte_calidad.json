@@ -1,0 +1,39 @@
+{
+    "proyecto": "Chiapa Inteligente",
+    "fecha_procesamiento": "2026-12-01T05:20:35.752958+00:00",
+    "fuente": "Dataset sintetico contextualizado V2",
+    "registros_originales": 300,
+    "registros_procesados": 300,
+    "registros_eliminados": 0,
+    "duplicados_originales": 0,
+    "nulos_originales": {
+        "id_queja": 0,
+        "descripcion": 0,
+        "categoria": 0,
+        "prioridad": 0,
+        "municipio": 0,
+        "estado": 0,
+        "estado_atencion": 0,
+        "fuente": 0,
+        "es_sintetico": 0,
+        "grupo_plantilla": 0
+    },
+    "nulos_finales": 0,
+    "valores_atipicos": {
+        "longitud_texto": 1,
+        "numero_palabras": 0
+    },
+    "distribucion_categorias": {
+        "Drenaje": 100,
+        "Agua potable": 65,
+        "Alumbrado público": 50,
+        "Infraestructura vial": 35,
+        "Residuos sólidos": 25,
+        "Espacios públicos": 25
+    },
+    "distribucion_prioridades": {
+        "Media": 134,
+        "Alta": 110,
+        "Baja": 56
+    }
+}

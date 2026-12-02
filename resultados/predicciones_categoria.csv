@@ -1,0 +1,62 @@
+﻿id_queja,clase_real,clase_predicha,correcta
+SIM-0002,Espacios públicos,Espacios públicos,True
+SIM-0004,Agua potable,Agua potable,True
+SIM-0010,Infraestructura vial,Infraestructura vial,True
+SIM-0014,Agua potable,Agua potable,True
+SIM-0016,Drenaje,Drenaje,True
+SIM-0020,Infraestructura vial,Infraestructura vial,True
+SIM-0023,Drenaje,Drenaje,True
+SIM-0025,Residuos sólidos,Residuos sólidos,True
+SIM-0028,Espacios públicos,Residuos sólidos,False
+SIM-0029,Infraestructura vial,Infraestructura vial,True
+SIM-0031,Agua potable,Agua potable,True
+SIM-0034,Agua potable,Agua potable,True
+SIM-0035,Drenaje,Drenaje,True
+SIM-0036,Residuos sólidos,Residuos sólidos,True
+SIM-0040,Alumbrado público,Alumbrado público,True
+SIM-0048,Drenaje,Drenaje,True
+SIM-0050,Drenaje,Drenaje,True
+SIM-0052,Residuos sólidos,Residuos sólidos,True
+SIM-0054,Alumbrado público,Alumbrado público,True
+SIM-0055,Espacios públicos,Residuos sólidos,False
+SIM-0056,Espacios públicos,Residuos sólidos,False
+SIM-0066,Agua potable,Agua potable,True
+SIM-0068,Espacios públicos,Espacios públicos,True
+SIM-0072,Residuos sólidos,Residuos sólidos,True
+SIM-0083,Agua potable,Agua potable,True
+SIM-0088,Alumbrado público,Alumbrado público,True
+SIM-0091,Infraestructura vial,Espacios públicos,False
+SIM-0094,Drenaje,Drenaje,True
+SIM-0103,Agua potable,Agua potable,True
+SIM-0112,Espacios públicos,Espacios públicos,True
+SIM-0127,Agua potable,Agua potable,True
+SIM-0139,Infraestructura vial,Infraestructura vial,True
+SIM-0142,Residuos sólidos,Residuos sólidos,True
+SIM-0151,Espacios públicos,Espacios públicos,True
+SIM-0156,Drenaje,Drenaje,True
+SIM-0166,Residuos sólidos,Residuos sólidos,True
+SIM-0169,Infraestructura vial,Infraestructura vial,True
+SIM-0171,Alumbrado público,Alumbrado público,True
+SIM-0183,Espacios públicos,Espacios públicos,True
+SIM-0184,Espacios públicos,Residuos sólidos,False
+SIM-0193,Drenaje,Drenaje,True
+SIM-0199,Agua potable,Agua potable,True
+SIM-0204,Drenaje,Drenaje,True
+SIM-0211,Residuos sólidos,Residuos sólidos,True
+SIM-0216,Alumbrado público,Infraestructura vial,False
+SIM-0218,Espacios públicos,Residuos sólidos,False
+SIM-0220,Agua potable,Agua potable,True
+SIM-0224,Infraestructura vial,Infraestructura vial,True
+SIM-0236,Agua potable,Agua potable,True
+SIM-0243,Infraestructura vial,Infraestructura vial,True
+SIM-0244,Agua potable,Agua potable,True
+SIM-0245,Drenaje,Drenaje,True
+SIM-0247,Infraestructura vial,Espacios públicos,False
+SIM-0253,Residuos sólidos,Residuos sólidos,True
+SIM-0257,Agua potable,Agua potable,True
+SIM-0265,Alumbrado público,Alumbrado público,True
+SIM-0267,Espacios públicos,Residuos sólidos,False
+SIM-0271,Alumbrado público,Infraestructura vial,False
+SIM-0278,Alumbrado público,Infraestructura vial,False
+SIM-0281,Espacios públicos,Infraestructura vial,False
+SIM-0299,Espacios públicos,Residuos sólidos,False

@@ -1,0 +1,141 @@
+{
+    "proyecto": "Chiapa Inteligente",
+    "version": "0.1.0-provisional",
+    "fecha_entrenamiento": "2026-11-29T02:04:52.853187+00:00",
+    "fuente": "Dataset sintetico provisional",
+    "registros_totales": 300,
+    "registros_entrenamiento": 239,
+    "registros_prueba": 61,
+    "grupos_compartidos": 0,
+    "validacion_cruzada": "StratifiedGroupKFold - 5 particiones",
+    "criterio_seleccion": "F1 Macro CV",
+    "modelos": {
+        "categoria": {
+            "objetivo": "categoria",
+            "algoritmo": "Regresion_Logistica",
+            "accuracy": 0.7868852459016393,
+            "precision_macro": 0.813997113997114,
+            "recall_macro": 0.7978988603988603,
+            "f1_macro": 0.7774804905239687,
+            "f1_macro_cv": 0.639046410178864,
+            "desviacion_cv": 0.1761392333267046,
+            "registros_entrenamiento": 239,
+            "registros_prueba": 61,
+            "mejores_parametros": {
+                "clasificador__C": 10,
+                "clasificador__class_weight": "balanced",
+                "tfidf__min_df": 1,
+                "tfidf__ngram_range": [
+                    1,
+                    1
+                ]
+            },
+            "reporte_clasificacion": {
+                "Agua potable": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 13.0
+                },
+                "Alumbrado público": {
+                    "precision": 1.0,
+                    "recall": 0.625,
+                    "f1-score": 0.7692307692307693,
+                    "support": 8.0
+                },
+                "Drenaje": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1-score": 1.0,
+                    "support": 10.0
+                },
+                "Espacios públicos": {
+                    "precision": 0.7142857142857143,
+                    "recall": 0.38461538461538464,
+                    "f1-score": 0.5,
+                    "support": 13.0
+                },
+                "Infraestructura vial": {
+                    "precision": 0.6363636363636364,
+                    "recall": 0.7777777777777778,
+                    "f1-score": 0.7,
+                    "support": 9.0
+                },
+                "Residuos sólidos": {
+                    "precision": 0.5333333333333333,
+                    "recall": 1.0,
+                    "f1-score": 0.6956521739130435,
+                    "support": 8.0
+                },
+                "accuracy": 0.7868852459016393,
+                "macro avg": {
+                    "precision": 0.813997113997114,
+                    "recall": 0.7978988603988603,
+                    "f1-score": 0.7774804905239687,
+                    "support": 61.0
+                },
+                "weighted avg": {
+                    "precision": 0.8242566176992406,
+                    "recall": 0.7868852459016393,
+                    "f1-score": 0.7790010417237787,
+                    "support": 61.0
+                }
+            }
+        },
+        "prioridad": {
+            "objetivo": "prioridad",
+            "algoritmo": "Regresion_Logistica",
+            "accuracy": 0.7704918032786885,
+            "precision_macro": 0.8194444444444443,
+            "recall_macro": 0.7627214170692431,
+            "f1_macro": 0.765974025974026,
+            "f1_macro_cv": 0.7224324841288134,
+            "desviacion_cv": 0.07754014895739084,
+            "registros_entrenamiento": 239,
+            "registros_prueba": 61,
+            "mejores_parametros": {
+                "clasificador__C": 1,
+                "clasificador__class_weight": "balanced",
+                "tfidf__min_df": 2,
+                "tfidf__ngram_range": [
+                    1,
+                    1
+                ]
+            },
+            "reporte_clasificacion": {
+                "Alta": {
+                    "precision": 1.0,
+                    "recall": 0.5555555555555556,
+                    "f1-score": 0.7142857142857143,
+                    "support": 18.0
+                },
+                "Baja": {
+                    "precision": 0.7916666666666666,
+                    "recall": 0.95,
+                    "f1-score": 0.8636363636363636,
+                    "support": 20.0
+                },
+                "Media": {
+                    "precision": 0.6666666666666666,
+                    "recall": 0.782608695652174,
+                    "f1-score": 0.72,
+                    "support": 23.0
+                },
+                "accuracy": 0.7704918032786885,
+                "macro avg": {
+                    "precision": 0.8194444444444443,
+                    "recall": 0.7627214170692431,
+                    "f1-score": 0.765974025974026,
+                    "support": 61.0
+                },
+                "weighted avg": {
+                    "precision": 0.8060109289617485,
+                    "recall": 0.7704918032786885,
+                    "f1-score": 0.7654077070470513,
+                    "support": 61.0
+                }
+            }
+        }
+    },
+    "limitacion": "Resultados experimentales obtenidos con datos sinteticos. Pendiente validacion con quejas reales."
+}

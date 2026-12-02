@@ -1,0 +1,38 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Credenciales privadas
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.sql
+*.dump
+
+# Archivos de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datos potencialmente confidenciales
+data/raw/*
+!data/raw/quejas_sinteticas_300.csv
+!data/raw/quejas_ciudadanas_v4_300.csv
+data/processed/
+
+# Ejecuciones experimentales MLOps
+ejecuciones/
+
+# Respaldos
+*.bak
+*.antes_textos
+*_respaldo.py
+*_antes_ajuste.py
+
+# Archivos temporales
+*.log
+.vscode/
+.DS_Store
